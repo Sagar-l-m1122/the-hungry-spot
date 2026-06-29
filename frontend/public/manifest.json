@@ -1,0 +1,17 @@
+{
+  "short_name": "Hungry Spot",
+  "name": "The Hungry Spot Café",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0a0a0a",
+  "theme_color": "#ff9f1c",
+  "display": "standalone",
+  "orientation": "portrait"
+}
